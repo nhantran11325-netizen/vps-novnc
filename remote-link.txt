@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://flyer-close-dated-copyrighted.trycloudflare.com/vnc.html
+URL       : https://moore-lamb-parliament-stationery.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 13:53:15
+Created   : 2026-11-29 21:59:45
 =======================================================
